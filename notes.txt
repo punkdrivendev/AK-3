@@ -1,0 +1,89 @@
+uname --all
+sudo apt update && sudo apt upgrade
+cat /etc/apt/sources.list
+sudo apt install vim
+cd /home/limb547
+cd Downloadsman ls
+ls -g
+dpkg --install CiscoPacketTracer_901_Ubuntu_64bit.deb
+sudo dpkg --install CiscoPacketTracer_901_Ubuntu_64bit.deb
+cd /
+su
+exit
+echo hi all
+export hi="hi all here!"
+printenv hi PWD
+touch hi.sh
+echo $PATH
+vi hi.sh
+chmod a+x hi.sh
+chmod a+rwx hi.sh
+./hi.sh
+./hi.sh Ukraine
+cp scripts /home/limb547/Documents
+cp --recursive /usr/bin/scripts /home/limb547/Documents
+cd scripts
+mv hi.sh ..
+cd ..
+rm scripts
+rm -r scripts
+cd /bin
+ls -g
+cd ../../
+tar -cvf scripts.tar scripts
+tar -tvf scripts.tar
+cat /var/log/pacman.log
+tail -n 20 /var/log/pacman.log
+cd /
+sudo find / -name '*dhcp*'
+sudo find / -iname '*dhcp*'
+sudo find / -iname '*dhcp*' | grep -w "etc"
+ping -c 4 google.com
+date > log.txt | ping -c 15 google.com
+sudo ping -c 15 google.com
+vlc
+cd /bin
+ls 
+echo $PATH
+set
+printenv USER
+cd /etc/
+ls -g 
+cd ..
+cd lib
+ls -g
+dmesg
+sudo dmesg
+ls /dev
+sudo dmesg -C
+sudo dmesg | tail -n 20
+lsblk -fs
+cd /home
+ls -g
+lsmod
+cd /proc
+cat /proc/cpuinfo
+echo 1 > /proc/sys/net/ipv4/ip_forward
+sudo sh -c 'echo 1 > /proc/sys/net/ipv4/ip_forward'
+su
+iwconfig
+ip addr
+cd ~
+echo "vika" > 1.txt
+cat 1.txt
+echo "vasya" > 2.txt
+cat 2.txt
+diff 1.txt 2.txt
+history
+lspci
+history > history.txt
+
+fg
+ps -eo user,pid,lstart,stat,time,args | grep '[p]ing'
+kill -TERM 12064
+pgrep -af ping
+kill 13235
+sudo kill -9 13235
+sudo killall vlc
+sudo pkill -x vlc
+sudo killall -9 vlc
